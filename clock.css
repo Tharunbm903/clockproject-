@@ -1,0 +1,28 @@
+body{
+    background-color: rgba(0, 0, 0, 0.912);
+    columns: white;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    height: 100vh;
+}
+.clock{
+    
+    text-align: center;
+}
+.time{
+    color: white;
+    font-size: 190px;
+   
+    
+}
+.button{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.btn{
+    font-size: 30px;
+    margin-top: 10px;
+    margin-inline: 14px;
+}
